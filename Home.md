@@ -15,42 +15,49 @@ Here are my step by step procedures that I have followed in completing the ICP2 
 ### STEP 1 :- 
 Firstly I have downloaded existing source code and I have ran it in my visual studio IDE. Here is the screen shot of my first out put.
 
------------------------ ss of first out put --------------------------------
+![first output image](https://github.com/kasivivekkasivivek/ICP2_css_task/blob/main/CSS_Inclass/GoogleTask/images/ss%20of%20first%20out%20put.PNG)
 
 ### STEP 2 :- 
 
 So my task here is to change the existing page into the new page which contains notification icon and my profile image. I was even asked to add the recent search tabs below the search bar. The below image explains in detail about my task and changes I need to make from the above image.
 
------------------------- TO do image -----------------
+![my task image](https://github.com/kasivivekkasivivek/ICP2_css_task/blob/main/CSS_Inclass/ToDo.png)
 
 ### STEP 3 :- 
 
-So my task mainly includes 2 tasks , they are firstly creating a notification icon and profile photo on the top right corner. So I did it using list concept where I used list item (li) for each notification icon and profile photo. Below is the screen shot of code I have added to get desired changes in the web page. So Firstly I have commented signIn button and added replaced it with new code. The below screen shot includes both HTML code and CSS code.
+So my task mainly includes 2 steps , they are firstly creating a notification icon and profile photo on the top right corner. So I did it using list concept where I used list item (li) for each notification icon and profile photo. Below is the screen shot of code I have added to get desired changes in the web page. So Firstly I have commented signIn button and added replaced it with new code. The below screen shot includes both HTML code and CSS code.
 
-------------- HTML not and image code  ----------------------
-------------- CSS not and image code ----------------
+![Notification and Profile photo HTML code](https://github.com/kasivivekkasivivek/ICP2_css_task/blob/main/CSS_Inclass/GoogleTask/images/HTML%20not%20and%20image%20code.PNG)
+
+![notification and profile photo css code](https://github.com/kasivivekkasivivek/ICP2_css_task/blob/main/CSS_Inclass/GoogleTask/images/css%20not%20and%20image%20code.PNG)
 
 Here is the output after making the desired changes in the code .
 
-------------------image of change 1 -----------------------
+![After adding notification and profile photo screen shot](https://github.com/kasivivekkasivivek/ICP2_css_task/blob/main/CSS_Inclass/GoogleTask/images/after%20change%20not%20and%20profile.PNG)
 
 
 
 ### STEP 3 :- 
 So secondly I have added recent tabs block by commenting existing code and making desired changes to the existing code. I have developed this block of web page  using div concept ,  class and id concepts and used css to give styling to the block.
 
---------------  image of recent tabs added code html -----------------
------------ image of recent tabs added code css 1 ----------------
------------- image of recent tabs added code css 2 -------------
+![HTML code of the recent  tabs block](https://github.com/kasivivekkasivivek/ICP2_css_task/blob/main/CSS_Inclass/GoogleTask/images/recent%20tabs%20html%20code.PNG)
+
+![recent tabs css code 1](https://github.com/kasivivekkasivivek/ICP2_css_task/blob/main/CSS_Inclass/GoogleTask/images/recent%20tabs%20css%201.PNG)
+
+![recent tabs css code 2](https://github.com/kasivivekkasivivek/ICP2_css_task/blob/main/CSS_Inclass/GoogleTask/images/recent%20tabs%20css%202.PNG)
 
 So here is the output after making the desired changes in the code. 
 
-------------image after recent tabs adding -----------
+![Image after adding recent tabs ](https://github.com/kasivivekkasivivek/ICP2_css_task/blob/main/CSS_Inclass/GoogleTask/images/after%20adding%20recent%20tabs.PNG)
 
 ### STEP 4 :- 
 Finally the web page after making all the desired changes vs before making any changes.
--------------- final image before making any changes -------------------
----------------final image after making changes -----------------
+
+![Image before making any changes ](https://github.com/kasivivekkasivivek/ICP2_css_task/blob/main/CSS_Inclass/GoogleTask/images/finall%20before%20any%20change.PNG)
+
+![Image after making all the desired changes ](https://github.com/kasivivekkasivivek/ICP2_css_task/blob/main/CSS_Inclass/GoogleTask/images/final%20after%20all%20changes.PNG)
 
 
+
+## Happy Coding !!
 
