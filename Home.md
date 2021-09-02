@@ -25,7 +25,7 @@ So my task here is to change the existing page into the new page which contains 
 
 ### STEP 3 :- 
 
-So my task mainly includes 2 steps , they are firstly creating a notification icon and profile photo on the top right corner. So I did it using list concept where I used list item (li) for each notification icon and profile photo. Below is the screen shot of code I have added to get desired changes in the web page. So Firstly I have commented signIn button and added replaced it with new code. The below screen shot includes both HTML code and CSS code.
+So my task mainly includes 2 steps , they are firstly creating a notification icon and profile photo on the top right corner. So I did it using list concept where I used list item (li) for each notification icon and profile photo. Below is the screen shot of code I have added to get desired changes in the web page. So Firstly I have commented signIn button and replaced it with new code. The below screen shot includes both HTML code and CSS code.
 
 ![Notification and Profile photo HTML code](https://github.com/kasivivekkasivivek/ICP2_css_task/blob/main/CSS_Inclass/GoogleTask/images/HTML%20not%20and%20image%20code.PNG)
 
@@ -37,7 +37,7 @@ Here is the output after making the desired changes in the code .
 
 
 
-### STEP 3 :- 
+### STEP 4 :- 
 So secondly I have added recent tabs block by commenting existing code and making desired changes to the existing code. I have developed this block of web page  using div concept ,  class and id concepts and used css to give styling to the block.
 
 ![HTML code of the recent  tabs block](https://github.com/kasivivekkasivivek/ICP2_css_task/blob/main/CSS_Inclass/GoogleTask/images/recent%20tabs%20html%20code.PNG)
@@ -50,10 +50,12 @@ So here is the output after making the desired changes in the code.
 
 ![Image after adding recent tabs ](https://github.com/kasivivekkasivivek/ICP2_css_task/blob/main/CSS_Inclass/GoogleTask/images/after%20adding%20recent%20tabs.PNG)
 
-### STEP 4 :- 
+### STEP 5 :- 
 Finally the web page after making all the desired changes vs before making any changes.
 
 ![Image before making any changes ](https://github.com/kasivivekkasivivek/ICP2_css_task/blob/main/CSS_Inclass/GoogleTask/images/finall%20before%20any%20change.PNG)
+
+#### to           
 
 ![Image after making all the desired changes ](https://github.com/kasivivekkasivivek/ICP2_css_task/blob/main/CSS_Inclass/GoogleTask/images/final%20after%20all%20changes.PNG)
 
