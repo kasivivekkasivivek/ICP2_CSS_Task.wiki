@@ -1,4 +1,4 @@
-# Welcome to the ICP2 
+# Welcome to the ICP2 CSS Task
 
 This is my second ICP under the web and mobile application development class.
 
