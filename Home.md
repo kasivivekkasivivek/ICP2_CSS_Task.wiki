@@ -7,9 +7,7 @@ This is my second ICP under the web and mobile application development class.
 ## coordinator Name :- Dr. Yugyung Lee 
 ## TA's :- Khan, Muhammad Zubair and Alanazi, Ahmed
 
-### This ICP has 2 task they are HTML task and CSS task.
-
-## CSS TASK :- 
+## CSS TASK 1:- 
 Here are my step by step procedures that I have followed in completing the ICP2 CSS task.
 
 ### STEP 1 :- 
@@ -65,6 +63,10 @@ Finally the web page after making all the desired changes vs before making any c
 
 ![full screen shot of the web page ](https://github.com/kasivivekkasivivek/ICP2_CSS_Task/blob/main/CSS_Inclass/GoogleTask/images/new%20full%20image.PNG)
 
+
+<br> <br>
+
+## CSS Task 2:- 
 
 
 ## Happy Coding !!
