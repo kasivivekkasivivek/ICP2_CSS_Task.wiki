@@ -40,24 +40,26 @@ Here is the output after making the desired changes in the code .
 ### STEP 4 :- 
 So secondly I have added recent tabs block by commenting existing code and making desired changes to the existing code. I have developed this block of web page  using div concept ,  class and id concepts and used css to give styling to the block.
 
-![HTML code of the recent  tabs block](https://github.com/kasivivekkasivivek/ICP2_css_task/blob/main/CSS_Inclass/GoogleTask/images/recent%20tabs%20html%20code.PNG)
+------------ new recent tabs image code 1 -----------------
+-------------new recent tabs image code 2 --------------==
 
-![recent tabs css code 1](https://github.com/kasivivekkasivivek/ICP2_css_task/blob/main/CSS_Inclass/GoogleTask/images/recent%20tabs%20css%201.PNG)
+And here is the css code to adding the styling for recent tabs container and images inside them.
+----------new recent tabs css 1 ---------------
+----------- new recent tabs css 2 ---------------
 
-![recent tabs css code 2](https://github.com/kasivivekkasivivek/ICP2_css_task/blob/main/CSS_Inclass/GoogleTask/images/recent%20tabs%20css%202.PNG)
 
 So here is the output after making the desired changes in the code. 
 
-![Image after adding recent tabs ](https://github.com/kasivivekkasivivek/ICP2_css_task/blob/main/CSS_Inclass/GoogleTask/images/after%20adding%20recent%20tabs.PNG)
+ ---------------------- image after making changes  --------------------
 
 ### STEP 5 :- 
 Finally the web page after making all the desired changes vs before making any changes.
 
 ![Image before making any changes ](https://github.com/kasivivekkasivivek/ICP2_css_task/blob/main/CSS_Inclass/GoogleTask/images/finall%20before%20any%20change.PNG)
 
-#### to           
+ to           
 
-![Image after making all the desired changes ](https://github.com/kasivivekkasivivek/ICP2_css_task/blob/main/CSS_Inclass/GoogleTask/images/final%20after%20all%20changes.PNG)
+------------------- final image -----------------------
 
 
 
