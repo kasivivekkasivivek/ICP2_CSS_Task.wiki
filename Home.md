@@ -69,6 +69,11 @@ Finally the web page after making all the desired changes vs before making any c
 
 ## CSS Task 2:- 
 
+The task here is to create a grid container with several color shaped cubes and these should be center-aligned.
+Firstly I have created a container and assigned properties to center the container. And after that I have created sub containers to align and used flex-wrap property to wrap them accordingly. The below code screen shot of HTML and CSS would demonstrate how it worked.
+
+------------ HTML Code screenshot ----------------
+
 
 ## Happy Coding !!
 
