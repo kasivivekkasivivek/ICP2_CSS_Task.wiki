@@ -40,17 +40,21 @@ Here is the output after making the desired changes in the code .
 ### STEP 4 :- 
 So secondly I have added recent tabs block by commenting existing code and making desired changes to the existing code. I have developed this block of web page  using div concept ,  class and id concepts and used css to give styling to the block.
 
------------- new recent tabs image code 1 -----------------
--------------new recent tabs image code 2 --------------==
+![recent tabs HTML code 1](https://github.com/kasivivekkasivivek/ICP2_CSS_Task/blob/main/CSS_Inclass/GoogleTask/images/new%20recent%20tabs%20code%20image.PNG)
+
+![recent tabs HTML code 2](https://github.com/kasivivekkasivivek/ICP2_CSS_Task/blob/main/CSS_Inclass/GoogleTask/images/new%20recent%20tabs%20code%20image%202.PNG)
 
 And here is the css code to adding the styling for recent tabs container and images inside them.
-----------new recent tabs css 1 ---------------
------------ new recent tabs css 2 ---------------
+<br>
+
+![recent tabs CSS code 1](https://github.com/kasivivekkasivivek/ICP2_CSS_Task/blob/main/CSS_Inclass/GoogleTask/images/recent%20tabs%20css%201.PNG)
+
+![Recent tabs css code 2](https://github.com/kasivivekkasivivek/ICP2_CSS_Task/blob/main/CSS_Inclass/GoogleTask/images/new%20recent%20tabs%20css%202.PNG)
 
 
 So here is the output after making the desired changes in the code. 
 
- ---------------------- image after making changes  --------------------
+ ![output of recent tabs container](https://github.com/kasivivekkasivivek/ICP2_CSS_Task/blob/main/CSS_Inclass/GoogleTask/images/new%20output.PNG)
 
 ### STEP 5 :- 
 Finally the web page after making all the desired changes vs before making any changes.
@@ -59,7 +63,7 @@ Finally the web page after making all the desired changes vs before making any c
 
  to           
 
-------------------- final image -----------------------
+![full screen shot of the web page ](https://github.com/kasivivekkasivivek/ICP2_CSS_Task/blob/main/CSS_Inclass/GoogleTask/images/new%20full%20image.PNG)
 
 
 
